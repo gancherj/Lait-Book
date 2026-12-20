@@ -22,3 +22,5 @@ The Lait tutorial is meant to be read in order, from beginning to end:
 - [Errors](./tutorial/errors.md)
 
 Additional information about functions and datatypes built in with Lait are [here](./stdlib.md).
+
+The repository for this book is [here](https://github.com/gancherj/Lait-Book).
