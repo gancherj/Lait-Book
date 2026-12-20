@@ -26,3 +26,7 @@ npm install
 npm run build               # == mdbook build
 npm run serve               # same, with mdbook's live reload
 ```
+
+## Deploying
+
+The textbook is deployed to https://lait-lang.com/, which automatically syncs with https://github.com/gancherj/Lait-Site/. To update the deployment, `deploy.sh` sends the built textbook to https://github.com/gancherj/Lait-Site/. 
