@@ -24,3 +24,5 @@ The Lait tutorial is meant to be read in order, from beginning to end:
 Additional information about functions and datatypes built in with Lait are [here](./stdlib.md).
 
 The repository for this book is [here](https://github.com/gancherj/Lait-Book).
+
+> The name "Lait" originates in [Plait](https://docs.racket-lang.org/plait/index.html): another ML-like language in the [Racket](https://racket-lang.org) ecosystem.
